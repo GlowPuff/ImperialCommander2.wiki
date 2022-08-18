@@ -46,7 +46,7 @@ Star Wars, the Star Wars logo, and all other logos, characters, artwork, stories
 
 **Imperial Commander** is a non-profit project, available free of charge. It is in no way affiliated with or endorsed by Lucasfilm Limited, Disney, Fantasy Flight Games or any of their subsidiaries, employees, or associates.
 
-Original concept by Noldorion. Realization, implementation, coding and design by <a href="https://github.com/GlowPuff">GlowPuff</a>.
+Original concept by <a href="https://github.com/Noldorion">Noldorion</a>. Realization, implementation, coding and design by <a href="https://github.com/GlowPuff">GlowPuff</a>.
 
 # Translations
 **Imperial Commander** is available in multiple languages. If you want to help translate it, just open an issue in the repository or contact <a href="https://boardgamegeek.com/user/Noldorion">Noldorion</a> on BGG to let us know.
