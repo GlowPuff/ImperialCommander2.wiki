@@ -24,7 +24,7 @@ The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 
 * **[Imperial Commander](https://github.com/GlowPuff/ImperialCommander2/releases/latest/)** (Click on **Assets** and download the file - ANDROID version coming soon.)<br>
 * **[Imperial Commander Editor](https://github.com/GlowPuff/ICEditor/releases/latest/)** (Click on **Assets** and download the file - Windows only.)<br>
 * **[Editor Documentation](https://github.com/GlowPuff/ICEditor/wiki)**
-* **[Saga Translator (Helper app to translate Saga missions)](https://github.com/GlowPuff/SagaTranslator/releases)** (Click on **Assets** and download the file - Windows only.)<br>
+* **[Saga Translator (helper app to translate Saga missions)](https://github.com/GlowPuff/SagaTranslator/releases)** (Click on **Assets** and download the file - Windows only.)<br>
 * **[YouTube Explanation Videos](https://www.youtube.com/channel/UC8mzMnsLZPgzQW2X2EkCR-Q)**
 
 **MacOS / Linux NOTES:** see the NOTE.txt included inside the zip file.
