@@ -21,7 +21,7 @@ To use **Imperial Commander**, you need a physical copy of the core game as well
 The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 2. It is a tool that allows creators to create their own custom missions for "Saga" mode. It is an easy-to-use, but powerful tool that aims to give players all the freedoms they need to create their own epic STAR WARS adventures.
 
 # Downloads & Links
-* **[Imperial Commander](https://github.com/GlowPuff/ImperialCommander2/releases/latest/)** (Click on **Assets** and download the file - ANDROID version coming soon.)<br>
+* **[Imperial Commander](https://github.com/GlowPuff/ImperialCommander2/releases/latest/)** (Click on **Assets** and download the file - Windows, Android, MacOS, Linux)<br>
 * **[Imperial Commander Editor](https://github.com/GlowPuff/ICEditor/releases/latest/)** (Click on **Assets** and download the file - Windows only.)<br>
 * **[Editor Documentation](https://github.com/GlowPuff/ICEditor/wiki)**
 * **[Saga Translator (helper app to translate Saga missions)](https://github.com/GlowPuff/SagaTranslator/releases)** (Click on **Assets** and download the file - Windows only.)<br>
