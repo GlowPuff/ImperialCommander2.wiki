@@ -27,7 +27,8 @@ The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 
 * **[Saga Translator (helper app to translate Saga missions)](https://github.com/GlowPuff/SagaTranslator/releases)** (Click on **Assets** and download the file - Windows only.)<br>
 * **[YouTube Explanation Videos](https://www.youtube.com/channel/UC8mzMnsLZPgzQW2X2EkCR-Q)**
 
-**MacOS / Linux NOTES:** see the NOTE.txt included inside the zip file.
+**MacOS / Linux NOTES:** see the NOTE.txt included inside the zip file.<br>
+**iOS:** Imperial Commander is not available on iOS, but can be streamed using [SteamLink](https://github.com/GlowPuff/ImperialCommander2/wiki/8.-Tips-and-Tricks#playing-on-ios-via-steam-link) or Kino Console.
 
 # Custom Mission Downloads
 The official missions are directly implemented in the app. Custom-made missions can be dropped in the Imperial Commander Google Drive:
