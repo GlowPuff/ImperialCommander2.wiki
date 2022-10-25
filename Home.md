@@ -40,7 +40,8 @@ Here you can also download the official mission JSONs in case you want to tinker
 # Acknowledgements
 Kudos to **RedJak** for creating and designing the original *RedJak’s Automated Imperial Variant* that inspired the creation of this app, to **frenchie746** for expanding it before me, and to **ilujito** for feedback and help on my expansion.
 
-Full credit goes also to Fantasy Flight Games for Imperial Assault and the *Legends of the Alliance* app, especially to **Tony Fanchi, Todd Michlitsch, Brandon Perdue, Jason Walden, Adam Baker** and **Molly Glover** for designing, developing, producing and editing the *Legends of the Alliance* app and its rulebook on which this variant is based.
+Full credit goes also to Fantasy Flight Games for Imperial Assault and the *Legends of the Alliance* app, especially to **Tony Fanchi, Todd Michlitsch, Brandon Perdue, Jason Walden, Adam Baker** and **Molly Glover** for designing, developing, producing and editing the *Legends of the Alliance* app and its rulebook on which this variant is based. Special thanks also to fellow BoardGameGeek [Ian Solo](https://boardgamegeek.com/user/happyfan)
+, who went to all the trouble to collect and process all the instructions and bonus effects from the *Legends of the Alliance* app.
 
 Thank you for everything, people – you are awesome, and I am merely exploiting your work.
 
