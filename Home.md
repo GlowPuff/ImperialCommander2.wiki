@@ -14,6 +14,9 @@ To use **Imperial Commander**, you need a physical copy of the core game as well
 ### Saga
 "Saga" mode was introduced in Imperial Commander 2. Inspired by Fantasy Flight Games' official *Legends of the Alliance* app, "Saga" mode allows players to experience the official, printed campaigns in a way very close to the official app. The app takes over the role of a "game master", providing interactive maps, handles events, narration, and the behavior of Imperial groups. It is a much more streamlined experience that aims to eliminate the need for the campaign guides. "Saga" mode features all missions from the Core Game, Twin Shadows, and Heart of the Empire, with the remaining missions to follow.
 
+### Campaign
+"Campaign" Mode uses Saga missions to guide you through a full campaign using the expansion of your choice (or a fully custom campaign). It sets up the proper mission list, and allows mission customization where allowed, including adding and removing Forced missions. Campaign mode acts as a "virtual campaign log" that allows you to keep track of XP, credits and rewards, your heroes, their skills and items, general items you've purchased, earned villains, and allies. All of these can be added and removed from the campaign as you see fit. The campaign is auto-saved.
+
 ### Classic
 "Classic" mode is the mode that Imperial Commander initially started with. In classic mode, the app takes over threat management, deployment, and activation of Imperial figures, but leaves the rest of the game to the players. Players use the campaign guide to set up missions, handle events, and advance the story. "Classic" mode offers a wealth of options to tailor the experience to the players' liking, like manipulating threat and deployment, mission settings, and so on. The downside is that it is a lot more administration work. "Classic" mode features all published missions.
 
