@@ -1,3 +1,6 @@
+## Warning: Documentation for an upcoming version (June 2023)
+This documentation is currently being updated to an upcoming version which will be released in the next few weeks. Until the release, the download version might differ slightly from the documentation while we update it.
+
 # What is this?
 **Imperial Commander** is an unofficial companion app for Fantasy Flight Games' **Star Wars: Imperial Assault**. The app eliminates the need for an Imperial player by taking on the role of a "narrator" who controls the Imperial side. It is directly inspired by FFG's own app _Legends of the Alliance_. It can be used to play all boxed campaigns, any side mission, and even custom missions. Players can also freely choose between the hands-off approach of "Classic" mode or the full narrative "Saga" mode. **Imperial Commander** supports all expansions, Ally and Villain packs.
 
