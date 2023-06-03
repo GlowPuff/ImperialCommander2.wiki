@@ -24,7 +24,7 @@ To use **Imperial Commander**, you need a physical copy of the core game as well
 "Classic" mode is the mode that Imperial Commander initially started with. In classic mode, the app takes over threat management, deployment, and activation of Imperial figures, but leaves the rest of the game to the players. Players use the campaign guide to set up missions, handle events, and advance the story. "Classic" mode offers a wealth of options to tailor the experience to the players' liking, like manipulating threat and deployment, mission settings, and so on. The downside is that it is a lot more administration work. "Classic" mode features all published missions.
 
 ### The Imperial Commander Editor
-The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 2. It is a tool that allows creators to create their own custom missions for "Saga" mode. It is an easy-to-use, but powerful tool that aims to give players all the freedoms they need to create their own epic STAR WARS adventures.
+The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 2. It is a tool that allows creators to create their own custom missions, campaigns, heroes, allies, villains, and enemies for "Saga"/"Campaign" mode. It is an easy-to-use, but powerful tool that aims to give players all the freedoms they need to create their own epic STAR WARS adventures.
 
 # Downloads & Links
 * **[Imperial Commander](https://github.com/GlowPuff/ImperialCommander2/releases/latest/)** (Click on **Assets** and download the file - Windows, Android, MacOS, Linux)<br>
