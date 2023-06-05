@@ -36,12 +36,18 @@ The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 
 **MacOS / Linux NOTES:** see the NOTE.txt included inside the zip file.<br>
 **iOS:** Imperial Commander is not available on iOS, but can be streamed using [SteamLink](https://github.com/GlowPuff/ImperialCommander2/wiki/8.-Tips-and-Tricks#playing-on-ios-via-steam-link) or Kino Console.
 
-# Custom Mission Downloads
-The official missions are directly implemented in the app. Custom-made missions can be dropped in the Imperial Commander Google Drive:
+# Custom Downloads
+The official missions are directly implemented in the app. Beyond this, Imperial Commander 2 supports the following custom game elements:
+
+**Custom missions**: Fan-made missions created with the Imperial Commander Editor.
+**Custom campaigns**: Fan-made campaigns consisting of multiple fan-made missions packaged together in a ZIP file and imported into the campaign manager.
+**Custom characters**: Fan-made heroes, villains, allies, or enemies that can be used just like regular groups.
+
+Custom elements can be downloaded from Google Drive:
 
 [Imperial Commander 2 Google Drive](https://drive.google.com/drive/folders/1TpJqtuY-zOL1hMSDbz6ZxengdB6hOKef?usp=sharing)
 
-Here you can also download the official mission JSONs in case you want to tinker with them, any official missions done but not yet implemented in the app, and modification of missions like Calhanol's [No Defeat Timer](https://boardgamegeek.com/thread/2901586/no-defeat-timer-variant-missions-imperial-commande) mod that eliminates the round limit.
+You can learn how to implement custom elements under [Getting Started and Basic Settings](https://github.com/GlowPuff/ImperialCommander2/wiki/0.-Getting-Started-and-Basic-Settings)
 
 # Acknowledgements
 Kudos to **RedJak** for creating and designing the original *RedJak’s Automated Imperial Variant* that inspired the creation of this app, to **frenchie746** for expanding it before me, and to **ilujito** for feedback and help on my expansion.
