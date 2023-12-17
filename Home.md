@@ -1,5 +1,5 @@
 # What is this?
-**Imperial Commander** is an unofficial companion app for Fantasy Flight Games' **Star Wars: Imperial Assault**. The app eliminates the need for an Imperial player by taking on the role of a "narrator" who controls the Imperial side. It is directly inspired by FFG's own app _Legends of the Alliance_. It can be used to play all boxed campaigns, any side mission, and even custom missions. Players can also freely choose between the hands-off approach of "Classic" mode or the full narrative "Saga" mode. **Imperial Commander** supports all expansions, Ally and Villain packs.
+**Imperial Commander** is an unofficial companion app for Fantasy Flight Games' **Star Wars: Imperial Assault**. The app eliminates the need for an Imperial player by taking on the role of a "narrator" who controls the Imperial side. It is directly inspired by FFG's own app _Legends of the Alliance_. It can be used to play all boxed campaigns, any side mission, and even custom missions. **Imperial Commander** supports all expansions, Ally and Villain packs.
 
 Additionally, **Imperial Commander** features a fully fleshed-out mission editor for you to create your very own Imperial Assault missions to play in the app and share with others.
 
@@ -16,9 +16,6 @@ To use **Imperial Commander**, you need a physical copy of the core game as well
 
 ### Campaign
 "Campaign" Mode uses Saga missions to guide you through a full campaign using the expansion of your choice (or a fully custom campaign). It sets up the proper mission list, and allows mission customization where allowed, including adding and removing Forced missions. Campaign mode acts as a "virtual campaign log" that allows you to keep track of XP, credits and rewards, your heroes, their skills and items, general items you've purchased, earned villains, and allies. All of these can be added and removed from the campaign as you see fit. The campaign is auto-saved.
-
-### Classic
-"Classic" mode is the mode that Imperial Commander initially started with. In classic mode, the app takes over threat management, deployment, and activation of Imperial figures, but leaves the rest of the game to the players. Players use the campaign guide to set up missions, handle events, and advance the story. "Classic" mode offers a wealth of options to tailor the experience to the players' liking, like manipulating threat and deployment, mission settings, and so on. The downside is that it is a lot more administration work. "Classic" mode features all published missions.
 
 ### The Imperial Commander Editor
 The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 2. It is a tool that allows creators to create their own custom missions, campaigns, heroes, allies, villains, and enemies for "Saga"/"Campaign" mode. It is an easy-to-use, but powerful tool that aims to give players all the freedoms they need to create their own epic STAR WARS adventures.
