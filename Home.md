@@ -64,4 +64,4 @@ Original concept by <a href="https://github.com/Noldorion">Noldorion</a>. Realiz
 # Translations
 **Imperial Commander** is available in multiple languages. If you want to help translate it, just open an issue in the repository or contact <a href="https://boardgamegeek.com/user/Noldorion">Noldorion</a> on BGG to let us know.
 
-**Is something unclear? Maybe you can find the answer in the [FAQ](https://github.com/Noldorion/IA-Imperial-Commander/wiki/7.-FAQ) or the [Tips and Tricks](https://github.com/Noldorion/IA-Imperial-Commander/wiki/8.-Tips-and-Tricks)!**
+**Is something unclear? Maybe you can find the answer in the [FAQ](https://github.com/GlowPuff/ImperialCommander2/wiki/7.-FAQ) or the [Tips and Tricks](https://github.com/GlowPuff/ImperialCommander2/wiki/8.-Tips-and-Tricks)!**
