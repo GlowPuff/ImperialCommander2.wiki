@@ -1,5 +1,9 @@
 # What is this?
-**Imperial Commander** is an unofficial companion app for Fantasy Flight Games' **Star Wars: Imperial Assault**. The app eliminates the need for an Imperial player by taking on the role of a "narrator" who controls the Imperial side. It is directly inspired by FFG's own app _Legends of the Alliance_. It can be used to play all boxed campaigns, any side mission, and even custom missions. **Imperial Commander** supports all expansions, Ally and Villain packs.
+**Imperial Commander** is an unofficial companion app for Fantasy Flight Games' **Star Wars: Imperial Assault**. The app eliminates the need for an Imperial player by taking on the role of a "narrator" who controls the Imperial side.
+
+Inspired by Fantasy Flight Games' official *Legends of the Alliance* app, **Imperial Commander** allows players to experience the official, printed missions in a way very close to the official app. The app takes over the role of a "game master", providing interactive maps, handles events, narration, and the behavior of Imperial groups.
+
+**Imperial Commander** can be used to play all boxed campaigns, any side mission, and even custom missions. It supports all expansions, Ally and Villain packs.
 
 Additionally, **Imperial Commander** features a fully fleshed-out mission editor for you to create your very own Imperial Assault missions to play in the app and share with others.
 
@@ -11,20 +15,20 @@ To use **Imperial Commander**, you need a physical copy of the core game as well
 
 ## Game Modes
 
-### Saga
-Inspired by Fantasy Flight Games' official *Legends of the Alliance* app, "Saga" mode allows players to experience the official, printed missions in a way very close to the official app. The app takes over the role of a "game master", providing interactive maps, handles events, narration, and the behavior of Imperial groups. It is a much more streamlined experience that aims to eliminate the need for the campaign guides. "Saga" is meant to be used to play one-off missions, or for groups who want to play campaigns with the printed campaign log. If you want to play a full campaign in the app, use "Campaign" mode.
-
 ### Campaign
-"Campaign" Mode uses Saga missions to guide you through a full campaign using the expansion of your choice (or a fully custom campaign). It sets up the proper mission list, and allows mission customization where allowed, including adding and removing Forced missions. Campaign mode acts as a "virtual campaign log" that allows you to keep track of XP, credits and rewards, your heroes, their skills and items, general items you've purchased, earned villains, and allies. All of these can be added and removed from the campaign as you see fit. The campaign is auto-saved.
+"Campaign" Mode uses a campaign manager to guide you through a full campaign using the expansion of your choice (or a fully custom campaign). It sets up the proper mission list, and allows mission customization where allowed, including adding and removing Forced missions. Campaign mode acts as a "virtual campaign log" that allows you to keep track of XP, credits and rewards, your heroes, their skills and items, general items you've purchased, earned villains, and allies. All of these can be added and removed from the campaign as you see fit. The campaign is auto-saved.
+
+### Mission
+"Mission" is meant to be used to play one-off missions, or for groups who want to play campaigns with the printed campaign log.
 
 ### The Imperial Commander Editor
-The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 2. It is a tool that allows creators to create their own custom missions, campaigns, heroes, allies, villains, and enemies for "Saga"/"Campaign" mode. It is an easy-to-use, but powerful tool that aims to give players all the freedoms they need to create their own epic STAR WARS adventures.
+The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 2. It is a tool that allows creators to create their own custom missions, campaigns, heroes, allies, villains, and enemies. It is an easy-to-use, but powerful tool that aims to give players all the freedoms they need to create their own epic STAR WARS adventures.
 
 # Downloads & Links
 * **[Imperial Commander](https://github.com/GlowPuff/ImperialCommander2/releases/latest/)** (Click on **Assets** and download the file - Windows, Android, MacOS, Linux)<br>
 * **[Imperial Commander Editor](https://github.com/GlowPuff/ICEditor/releases/latest/)** (Click on **Assets** and download the file - Windows only.)<br>
 * **[Editor Documentation](https://github.com/GlowPuff/ICEditor/wiki)**
-* **[Saga Translator (helper app to translate Saga missions)](https://github.com/GlowPuff/SagaTranslator/releases)** (Click on **Assets** and download the file - Windows only.)<br>
+* **[Saga Translator (helper app to translate missions)](https://github.com/GlowPuff/SagaTranslator/releases)** (Click on **Assets** and download the file - Windows only.)<br>
 * **[YouTube Explanation Videos](https://www.youtube.com/channel/UC8mzMnsLZPgzQW2X2EkCR-Q)**
 
 **MacOS / Linux NOTES:** see the NOTE.txt included inside the zip file.<br>
