@@ -18,7 +18,7 @@ To use **Imperial Commander**, you need a physical copy of the core game as well
 ### Campaign
 "Campaign" Mode uses a campaign manager to guide you through a full campaign using the expansion of your choice (or a fully custom campaign). It sets up the proper mission list, and allows mission customization where allowed, including adding and removing Forced missions. Campaign mode acts as a "virtual campaign log" that allows you to keep track of XP, credits and rewards, your heroes, their skills and items, general items you've purchased, earned villains, and allies. All of these can be added and removed from the campaign as you see fit. The campaign is auto-saved.
 
-### Mission
+### Mission (called "Saga" until Spring 2024 update)
 "Mission" is meant to be used to play one-off missions, or for groups who want to play campaigns with the printed campaign log.
 
 ### The Imperial Commander Editor
