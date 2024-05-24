@@ -6,7 +6,6 @@ This section of the documentation is not necessary to use **Imperial Commander**
 - [Deployment events](#deployment-events)
   * [Fuzzy Deployment](#fuzzy-deployment)
 - [Activation priority](#activation-priority)
-- [Events](#events-classic)
 - [Cost changes](#cost-changes)
 - [Adaptive Difficulty](#adaptive-difficulty)
 
@@ -54,9 +53,6 @@ If the app chooses to deploy a Tier III (=expensive) group, but does not have en
 Deployment groups are separated into two levels of activation priorities. Most groups are priority 2. However, some groups are sorted into activation priority 1. These are usually groups that benefit from activating early on, like the ISB Infiltrators, or high-profile groups that are often priority targets for the Rebels, like massive groups or villains.
 
 Activation is decided randomly by the app. However, if there are both priority 1 and priority 2 groups present, the app has a 70 % chance to activate a non-exhausted priority 1 group instead of a priority 2 group - enough to ensure that they often act first, but not enough to make it certain.
-
-### Events (Classic)
-At the end of each round, there's a 1-in-4 chance that a random event will be displayed. There are 27 events in total. Of those, 5 are beneficial to the Rebels, while 22 are beneficial to the Imperials. There's a hard limit to make sure that even with bad luck with the random number generator, no more than 3 events will happen during a single mission.
 
 ### Cost changes
 Some groups have had their threat cost changed.
