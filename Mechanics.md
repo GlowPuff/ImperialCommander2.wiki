@@ -64,8 +64,8 @@ Boba Fett|13|10
 Chewbacca|15|12
 Darth Vader|18|13
 Dengar|7|6
-Elite-Web Engineer|6|5
-Elite-Web Engineer Elite|8|7
+E-Web Engineer|6|5
+E-Web Engineer Elite|8|7
 General Sorin|8|5
 General Weiss|16|12
 Han Solo|12|9
